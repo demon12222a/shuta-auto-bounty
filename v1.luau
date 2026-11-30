@@ -1,14 +1,3 @@
-getgenv().AB_Config = {
-    AutoJoinTeam = "Pirates",
-    Theme = "light",
-    SkillKeys = {
-        Fighting = { "Z", "X", "C" },
-        Fruit    = { "Z", "X", "C", "V","F" },
-        Gun      = { "Z", "X" },
-        Sword    = { "Z", "X" },
-    },
-}
-
 local Vars = {
     VERSION = "v1(beta)",
     _CFG = getgenv().AB_Config or {},

@@ -52,6 +52,3 @@ loadstring(...)()
 | `AntiAFK` | `boolean` | `true` | 放置キック防止を有効にするかどうか |
 | `AutoRejoin` | `boolean` | `true` | 切断・退出時に同一サーバーへ再参加を試みるかどうか |
 | `DebugLog` | `boolean` | `false` | デバッグログを出力コンソールに表示するかどうか |
-
-### ないぶでふぉるとち
-`DefaultConfig` には上記に加えて、サーバーホップ閾値（`HopMinBounty` 等）・軌道移動（`OrbitSpeedPercent` / `CloseChaseRange` / `CloseChaseMultiplier`）・水面待機マージン（`WaterSurfaceMargin`）・V3能力発動距離（`V3ActivationRange`）などの内部パラメータも定義されています。必要に応じて `getgenv().AB_Config` 側から上書き可能

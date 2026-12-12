@@ -1,3 +1,4 @@
+--しゅたのオートバウンティーね勘違いすんな笑
 local Vars = {
     VERSION = "v1(beta)",
     _CFG = getgenv().AB_Config or {},
